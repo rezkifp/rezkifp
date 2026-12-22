@@ -10,6 +10,7 @@ Software Engineer & Systems Architect | Building end-to-end web systems, AI work
 - 🎮 **Game Developer / Gameplay Programmer** — Membangun mekanik game, sistem gameplay, dan pengalaman interaktif
 - 🌐 Portfolio & Projects: [Rezki Fajar Pratama](https://rezki.cyne.my.id)
 - 🚀 My Live Project: [**BeyondScript Studio**](https://beyondscript.cyne.my.id) (Game Studio)
+- 🕹️ Latest Game: [**UNERASED**](https://averagec1reng.itch.io/unerased)
 - ⚙️ Fokus pada sistem siap produksi yang ringan, terstruktur, dan scalable
 
 ---
